@@ -294,7 +294,7 @@ export function EnhancedBookCanvas() {
           <AspectRatio ratio={4/3} className="relative overflow-hidden">
             <div 
               id="book-canvas"
-              ref={drop}
+              ref={(element) => { drop(element) }}
               className={`w-full h-full relative cursor-crosshair ${isOver ? "bg-blue-50" : ""}`}
               style={{ 
                 minHeight: "600px",

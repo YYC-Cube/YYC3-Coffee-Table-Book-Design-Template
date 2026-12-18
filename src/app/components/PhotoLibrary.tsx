@@ -50,7 +50,7 @@ function DraggableImage({ image, viewMode }: DraggableImageProps) {
   if (viewMode === "list") {
     return (
       <Card 
-        ref={drag}
+        ref={(element) => { drag(element) }}
         className={`p-3 cursor-move transition-all ${isDragging ? "opacity-50" : "hover:shadow-md"}`}
       >
         <div className="flex items-center gap-3">
@@ -88,7 +88,7 @@ function DraggableImage({ image, viewMode }: DraggableImageProps) {
 
   return (
     <Card 
-      ref={drag}
+      ref={(element) => { drag(element) }}
       className={`p-2 cursor-move transition-all ${isDragging ? "opacity-50" : "hover:shadow-md"}`}
     >
       <div className="aspect-square bg-gray-100 rounded overflow-hidden mb-2">
