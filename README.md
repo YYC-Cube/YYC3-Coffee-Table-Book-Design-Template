@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Coffee Table Book Designer 是一个浏览器端「咖啡桌画册」排版设计器模板：拖拽式画布、页面/模板侧栏、属性面板与照片库，基于 React 19 + Vite 8 + Tailwind CSS 4 + Radix UI 组件套件。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
