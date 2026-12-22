@@ -10,7 +10,8 @@
     "preview": "vite preview --config vite.figma.config.ts",
     "format": "oxfmt",
     "test": "vitest run",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "coverage:badge": "node scripts/update-coverage-badge.mjs"
   },
   "dependencies": {
     "class-variance-authority-0.7.1": "npm:class-variance-authority@0.7.1",
