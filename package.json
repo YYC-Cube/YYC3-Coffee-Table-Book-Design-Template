@@ -4,7 +4,20 @@
   "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
-  "keywords": ["yyc3-coffee-table-book-design-template", "ai-family", "book", "coverage-gated", "design", "editorial", "layout", "print", "template", "typescript", "yanyucloudcube", "yyc3"],
+  "keywords": [
+    "yyc3-coffee-table-book-design-template",
+    "ai-family",
+    "book",
+    "coverage-gated",
+    "design",
+    "editorial",
+    "layout",
+    "print",
+    "template",
+    "typescript",
+    "yanyucloudcube",
+    "yyc3"
+  ],
   "scripts": {
     "dev": "vite --config vite.figma.config.ts",
     "build": "vite build --config vite.figma.config.ts",
@@ -15,6 +28,7 @@
     "coverage:badge": "node scripts/update-coverage-badge.mjs"
   },
   "dependencies": {
+    "@yyc3/i18n-core": "3.6.1",
     "class-variance-authority-0.7.1": "npm:class-variance-authority@0.7.1",
     "clsx": "*",
     "cmdk-1.1.1": "npm:cmdk@1.1.1",
