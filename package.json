@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
+  "keywords": ["yyc3-coffee-table-book-design-template", "ai-family", "book", "coverage-gated", "design", "editorial", "layout", "print", "template", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite --config vite.figma.config.ts",
     "build": "vite build --config vite.figma.config.ts",
