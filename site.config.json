@@ -5,5 +5,11 @@
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 咖啡桌书设计器",
+  "description": "在线设计个性化咖啡桌画册与版式，支持页面编排与视觉预览。",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
